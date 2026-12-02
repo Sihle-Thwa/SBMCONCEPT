@@ -13,9 +13,8 @@ The site presents support for organizations looking to plan, build, or modernize
 
 ## Website preview
 
-- **Live website:** https://www.sbmconcepts.com/
-- **Screenshot:** <img width="1902" height="934" alt="Screenshot 2026-11-28 013048" src="https://github.com/user-attachments/assets/5e8c5623-dbf3-4165-86e8-948d40c5cfe0" />
-
+- **Live website:** <https://www.sbmconcepts.com/>
+- **Screenshot:** ![Screenshot 2026-11-28 013048](https://github.com/user-attachments/assets/5e8c5623-dbf-4165-86e8-948d40c5cfe0)
 
 ## Current status
 
